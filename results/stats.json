@@ -1,0 +1,88 @@
+{
+  "n_users": 1892,
+  "n_items": 17632,
+  "n_test_users": 1874,
+  "top20_share_of_listening": 0.8215458393096924,
+  "als_vs_itemknn_ndcg_wilcoxon_p": 0.0002614435543871661,
+  "best_baseline": "ItemKNN",
+  "rerank": {
+    "ItemKNN": {
+      "base": {
+        "ndcg": 0.20112803894988254,
+        "novelty": 5.165845493591694,
+        "long_tail": 0.20501600853788687
+      },
+      "global_0.3": {
+        "ndcg": 0.19199274682336845,
+        "novelty": 5.609932753892113,
+        "long_tail": 0.28121664887940234
+      },
+      "personalised_0.3": {
+        "ndcg": 0.18509612082292193,
+        "novelty": 5.811662138663552,
+        "long_tail": 0.3283351120597652
+      },
+      "wilcoxon_ndcg_p": 2.6542134809529782e-15,
+      "wilcoxon_novelty_p": 2.88213912196718e-43,
+      "segments": {
+        "mainstream": {
+          "ndcg_change_global": -0.0009,
+          "ndcg_change_personalised": -0.0001,
+          "novelty_gain_global": 0.0968,
+          "novelty_gain_personalised": 0.026
+        },
+        "middle": {
+          "ndcg_change_global": -0.0115,
+          "ndcg_change_personalised": -0.0141,
+          "novelty_gain_global": 0.6877,
+          "novelty_gain_personalised": 0.7875
+        },
+        "explorer": {
+          "ndcg_change_global": -0.0151,
+          "ndcg_change_personalised": -0.0342,
+          "novelty_gain_global": 0.5505,
+          "novelty_gain_personalised": 1.1324
+        }
+      }
+    },
+    "ImplicitALS": {
+      "base": {
+        "ndcg": 0.18727962947427335,
+        "novelty": 4.7664541662192494,
+        "long_tail": 0.0019210245464247597
+      },
+      "global_0.3": {
+        "ndcg": 0.17541696476748955,
+        "novelty": 5.042433886484876,
+        "long_tail": 0.004909284951974386
+      },
+      "personalised_0.3": {
+        "ndcg": 0.17974200274002872,
+        "novelty": 5.199915782241973,
+        "long_tail": 0.028601921024546426
+      },
+      "wilcoxon_ndcg_p": 7.304253936126303e-08,
+      "wilcoxon_novelty_p": 1.3638170649884135e-25,
+      "segments": {
+        "mainstream": {
+          "ndcg_change_global": -0.0249,
+          "ndcg_change_personalised": -0.004,
+          "novelty_gain_global": 0.2558,
+          "novelty_gain_personalised": 0.0635
+        },
+        "middle": {
+          "ndcg_change_global": -0.0094,
+          "ndcg_change_personalised": -0.0095,
+          "novelty_gain_global": 0.2614,
+          "novelty_gain_personalised": 0.2797
+        },
+        "explorer": {
+          "ndcg_change_global": -0.001,
+          "ndcg_change_personalised": -0.0091,
+          "novelty_gain_global": 0.3113,
+          "novelty_gain_personalised": 0.9649
+        }
+      }
+    }
+  }
+}
